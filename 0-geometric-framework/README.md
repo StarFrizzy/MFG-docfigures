@@ -1,0 +1,10 @@
+# Document 0 — Geometric framework
+
+Scripts Python (Colab) qui produisent les figures du document 0.
+Chaque script produit une figure, enregistrée dans le dossier `figures/`
+du dépôt [MFG-0-geometric-framework](https://github.com/StarFrizzy/MFG-0-geometric-framework).
+
+## Correspondance figure ↔ script
+
+| Figure (`figures/`) | Script |
+|---|---|
