@@ -9,3 +9,4 @@ du dépôt [MFG-0-geometric-framework](https://github.com/StarFrizzy/MFG-0-geome
 | Figure (`figures/`) | Script |
 |---|---|
 | `fig_construction_principle.pdf` | `notebooks/fig_construction_principle.ipynb` |
+| `fig_study_domain.pdf` | `notebooks/fig_study_domain.ipynb` |
