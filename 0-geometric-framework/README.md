@@ -10,3 +10,4 @@ du dépôt [MFG-0-geometric-framework](https://github.com/StarFrizzy/MFG-0-geome
 |---|---|
 | `fig_construction_principle.pdf` | `notebooks/fig_construction_principle.ipynb` |
 | `fig_study_domain.pdf` | `notebooks/fig_study_domain.ipynb` |
+| `advanced/fig_centre_position.pdf` | `notebooks/advanced/fig_centre_position.ipynb` |
