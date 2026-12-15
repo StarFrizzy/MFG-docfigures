@@ -12,4 +12,3 @@ du dépôt [MFG-0-geometric-framework](https://github.com/StarFrizzy/MFG-0-geome
 | `fig_study_domain.pdf` | `notebooks/fig_study_domain.ipynb` |
 | `questions/fig_centre_position.pdf` | `notebooks/questions/fig_centre_position.ipynb` |
 | `questions/fig_study_domain_choices.pdf` | `notebooks/questions/fig_study_domain_choices.ipynb` |
-| `questions/fig_rule_not_equivariant.pdf` | `notebooks/questions/fig_rule_not_equivariant.ipynb` |
