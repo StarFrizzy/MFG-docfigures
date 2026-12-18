@@ -12,6 +12,7 @@ du dépôt [MFG-4-asymptotic-theorem](https://github.com/StarFrizzy/MFG-4-asympt
 | `fig_ellipses_fixed.pdf` | [`notebooks/fig_ellipses_fixed.ipynb`](notebooks/fig_ellipses_fixed.ipynb) |
 | `fig_squares_oa.pdf` | [`notebooks/fig_squares_oa.ipynb`](notebooks/fig_squares_oa.ipynb) |
 | `fig_ellipses_compensation.pdf` | [`notebooks/fig_ellipses_compensation.ipynb`](notebooks/fig_ellipses_compensation.ipynb) |
+| `fig_path.pdf` | [`notebooks/fig_path.ipynb`](notebooks/fig_path.ipynb) |
 | `fig_sym_circle.pdf` | [`notebooks/fig_sym_circle.ipynb`](notebooks/fig_sym_circle.ipynb) |
 | `fig_sym_elliptic.pdf` | [`notebooks/fig_sym_elliptic.ipynb`](notebooks/fig_sym_elliptic.ipynb) |
 | `fig_sym_squares_side.pdf` | [`notebooks/fig_sym_squares_side.ipynb`](notebooks/fig_sym_squares_side.ipynb) |
